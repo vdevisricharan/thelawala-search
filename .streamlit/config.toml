@@ -1,0 +1,46 @@
+[theme]
+base = "light"
+primaryColor = "#D94E04"
+backgroundColor = "#F4F5F8"
+secondaryBackgroundColor = "#FFFFFF"
+codeBackgroundColor = "#F1F3F7"
+textColor = "#16181F"
+linkColor = "#C44200"
+codeTextColor = "#1F2937"
+borderColor = "#E5E7EE"
+
+redColor = "#DC2626"
+orangeColor = "#E85D04"
+yellowColor = "#CA8A04"
+greenColor = "#15803D"
+blueColor = "#2563EB"
+violetColor = "#7C3AED"
+grayColor = "#525866"
+greenBackgroundColor = "#ECFDF3"
+greenTextColor = "#126E33"
+orangeBackgroundColor = "#FFF4ED"
+orangeTextColor = "#B84300"
+
+font = "'Plus Jakarta Sans':https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+headingFont = "'Plus Jakarta Sans':https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+
+baseFontSize = 14
+baseFontWeight = 400
+codeFontSize = "0.825rem"
+headingFontSizes = ["28px", "22px", "18px", "15px", "14px", "12px"]
+headingFontWeights = [800, 700, 700, 600, 600, 600]
+metricValueFontSize = "1.4rem"
+metricValueFontWeight = 700
+linkUnderline = false
+
+baseRadius = "12px"
+buttonRadius = "10px"
+showWidgetBorder = true
+showSidebarBorder = false
+paddingTop = "0.75rem"
+paddingBottom = "3.5rem"
+
+dataframeBorderColor = "#E5E7EE"
+dataframeHeaderBackgroundColor = "#F8F9FC"
+dataframeHeaderTextColor = "#374151"
